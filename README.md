@@ -29,6 +29,10 @@ Distilling China's official dietary guidelines into ready-to-use AI assistants �
 - 🗂 **[nutrition-assistants](https://github.com/runyuan-wang/nutrition-assistants)** — 系列合集入口 | the collection hub
 - 代表项目：[糖尿病食养助手](https://github.com/runyuan-wang/diabetes-food-guide-skill) · [脑卒中食养助手](https://github.com/runyuan-wang/stroke-food-guide-skill) · [慢性肾脏病食养助手](https://github.com/runyuan-wang/ckd-food-guide-skill)
 
+## 🏥 Clinical Tools · 临床工具
+
+- **[智养 · 营养费用智能管理](https://github.com/runyuan-wang/zhiyang-nutrition-cost)** — 按原料和用量核算肠内营养制剂的每袋费用、每日费用和预交余额；提供 Windows 局域网多人版和手机网页。 | An enteral nutrition cost calculator for per-bag and daily costs and remaining prepaid balance, with a multi-user Windows LAN app and a mobile web version.
+
 ## 🌌 Agent & Open Source · 开源共建
 
 - 🌠 **[LingTai 灵台](https://github.com/Lingtai-AI/lingtai-kernel)** — Agent OS。官方协作者 Outside Collaborator（kernel & TUI，triage 权限），**45 PR / 13 merged**，覆盖 daemon 调度、安全策略与 token cache
