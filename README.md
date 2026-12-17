@@ -32,6 +32,7 @@ Distilling China's official dietary guidelines into ready-to-use AI assistants �
 ## 🏥 Clinical Tools · 临床工具
 
 - **[智养 · 营养费用智能管理](https://github.com/runyuan-wang/zhiyang-nutrition-cost)** — 按原料和用量核算肠内营养制剂的每袋费用、每日费用和预交余额；提供 Windows 局域网多人版和手机网页。 | An enteral nutrition cost calculator for per-bag and daily costs and remaining prepaid balance, with a multi-user Windows LAN app and a mobile web version.
+- **[圆酱营养师工作台](https://github.com/runyuan-wang/zhiyang-nutritionist-workbench)** — 营养师客户管理工具：客户档案、饮食记录、趋势分析、异常预警与报告导出；Windows 单文件程序。 | A dietitian's client management workbench: client profiles, diet logs, trend analysis, alerts and report export, packaged as a single-file Windows app.
 
 ## 🌌 Agent & Open Source · 开源共建
 
@@ -78,7 +79,7 @@ Friends in nutrition, clinical work, and science communication are also very wel
 
 ## 📜 许可 · License
 
-本主页展示的项目均为公益开源，除仓库内另有说明外，统一采用 **MIT 许可证**：
+本主页展示的项目均为公益开源，除仓库内另有说明外，统一采用 **MIT 许可证**（[智养](https://github.com/runyuan-wang/zhiyang-nutrition-cost) 与 [圆酱营养师工作台](https://github.com/runyuan-wang/zhiyang-nutritionist-workbench) 采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）：
 
 - ✅ **随意使用**：学习、研究、转载、二次创作、**商用也可以** —— 保留原作者署名（王润圆 Runyuan Wang）就好啦 💛
 - 🌱 就这么简单。开源是为了帮助更多的人。
