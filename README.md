@@ -23,8 +23,8 @@ A clinical dietitian working frontline in a hospital. After hours, I distill off
 
 ## 🍚 Nutrition AI · 营养 AI
 
-把国家卫健委食养指南蒸馏成即贴即用的 AI 助手，**14 个开源仓库，全部 MIT**。
-Distilling China's official dietary guidelines into ready-to-use AI assistants — 14 open-source repos, all MIT.
+把国家卫健委食养指南蒸馏成即贴即用的 AI 助手，**14 个公开仓库，具体许可见各仓库**。
+Distilling China's official dietary guidelines into ready-to-use AI assistants — 14 public repositories; see each repository for its license.
 
 - 🗂 **[nutrition-assistants](https://github.com/runyuan-wang/nutrition-assistants)** — 系列合集入口 | the collection hub
 - 代表项目：[糖尿病食养助手](https://github.com/runyuan-wang/diabetes-food-guide-skill) · [脑卒中食养助手](https://github.com/runyuan-wang/stroke-food-guide-skill) · [慢性肾脏病食养助手](https://github.com/runyuan-wang/ckd-food-guide-skill)
@@ -79,14 +79,8 @@ Friends in nutrition, clinical work, and science communication are also very wel
 
 ## 📜 许可 · License
 
-本主页展示的项目均为公益开源，除仓库内另有说明外，统一采用 **MIT 许可证**（[智养](https://github.com/runyuan-wang/zhiyang-nutrition-cost) 与 [圆酱营养师工作台](https://github.com/runyuan-wang/zhiyang-nutritionist-workbench) 采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）：
+本主页原创且有权授权的内容采用 **MIT + NO CLAUDE（MITNC-1.0）**，详见 [LICENSE](LICENSE)。各项目依据其各自仓库的许可证授权，并非全部采用同一许可证；第三方与历史版本已授许可不变。此前注明采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 的 [智养](https://github.com/runyuan-wang/zhiyang-nutrition-cost) 和 [圆酱营养师工作台](https://github.com/runyuan-wang/zhiyang-nutritionist-workbench) 不属于本次变更。
 
-- ✅ **随意使用**：学习、研究、转载、二次创作、**商用也可以** —— 保留原作者署名（王润圆 Runyuan Wang）就好啦 💛
-- 🌱 就这么简单。开源是为了帮助更多的人。
+Original content that the author has rights to license is available under **MIT + NO CLAUDE (MITNC-1.0)** ([LICENSE](LICENSE), `LicenseRef-MITNC-1.0`). This is a source-available license, not OSI-approved open source. Third-party materials, separately licensed components, and rights already granted under earlier versions retain their existing terms. Each linked project's own license governs.
 
-All projects here are public-welfare open source under the **MIT License** unless otherwise noted:
-
-- ✅ **Free for anything**: learning, research, sharing, remixing — **yes, commercial use too** — just keep the original credit ("Runyuan Wang") 💛
-- 🌱 That's it. Open source is about helping more people.
-
-© 2026 王润圆 Runyuan Wang · MIT License
+© 2026 王润圆 Runyuan Wang · MITNC-1.0
