@@ -13,6 +13,8 @@
 ![LingTai](https://img.shields.io/badge/🌌_LingTai_Agent_OS-Outside_Collaborator-5B7FA6?style=flat-square)
 ![Location](https://img.shields.io/badge/📍_昆明-Kunming,_China-B5838D?style=flat-square)
 
+🔭 **云南省天文爱好者协会秘书处干事**
+
 </div>
 
 ---
@@ -62,7 +64,7 @@ Distilling China's official dietary guidelines into ready-to-use AI assistants �
 
 - 🍄 [Tiny Mushroom Forest](https://github.com/runyuan-wang/tiny-mushroom-forest) — 云南捡菌子桌面治愈小游戏
 - 🐾 [Pet2Desktop](https://github.com/runyuan-wang/pet2desktop) — 把宠物照片变成桌面小伙伴
-- ⭐ [食物观星](https://github.com/runyuan-wang/shiwu-guanxing) — 营养科普 × 星空探索（我还是天文爱好者协会秘书处干事）
+- ⭐ [食物观星](https://github.com/runyuan-wang/shiwu-guanxing) — 营养科普 × 星空探索
 
 ---
 
